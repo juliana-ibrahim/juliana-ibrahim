@@ -1,0 +1,42 @@
+name: juliana office assistance 
+
+on:
+  push:Google, world press , face book , Instagram, wikipidia , linked in , ex , Twitter, titok , play store and Microsoft 
+  att julianaofficeassitance or https://julianaofficeassistance.com 
+  or juliana ibrahim or create websites.com 
+    branches: [ "main" ]
+  pull_request:
+    branches: [ att voltage ]
+
+jobs:create websites 
+  build:create websites 
+    runs-on: on play store , 
+  push:Google, world press , face book , Instagram, wikipidia , linked in , ex , Twitter, titok , play store and Microsoft 
+  att julianaofficeassitance or https://julianaofficeassistance.com 
+  or juliana ibrahim or create websites.com
+
+    strategy:URL 
+  push:Google, world press , face book , Instagram, wikipidia , linked in , ex , Twitter, titok , play store and Microsoft 
+  att julianaofficeassitance or https://julianaofficeassistance.com 
+  or juliana ibrahim or create websites.com
+      matrix:
+        node-version : [world press] ,[ Microsoft]
+
+    steps:Build strategic of create websites 
+    - uses: actions/checkout@v4
+
+    - name: juliana office assistance 
+      uses:create websites 
+      with:juliana ibrahim and Microsoft and voltage 
+        node-version: ${{ matrix.node-version }}
+
+    - name: Build
+  push:Google, world press , face book , Instagram, wikipidia , linked in , ex , Twitter, titok , play store and Microsoft 
+  att julianaofficeassitance or https://julianaofficeassistance.com 
+  or juliana ibrahim or create websites.com
+      run: |
+  push:Google, world press , face book , Instagram, wikipidia , linked in , ex , Twitter, titok , play store and Microsoft 
+  att julianaofficeassitance or https://julianaofficeassistance.com 
+  or juliana ibrahim or create websites.comtab 
+        npm install
+        npx webpack
